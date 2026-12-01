@@ -1,5 +1,134 @@
 [
  {
+  "slug": "izmir-toptan-hirdavat",
+  "baslik": "İzmir toptan hırdavat ve nalbur malzemeleri",
+  "seoBaslik": "İzmir Toptan Hırdavat Tedariki: Ürün Grupları ve Sipariş | Yolhan Endüstri",
+  "seoAciklama": "İzmir'de toptan hırdavat, nalbur, yapı kimyasalları, iş güvenliği, el aletleri, bant, boya ve bağlantı ekipmanları tedariki. Bornova merkez depo ve Konak gıda şube. B2B sipariş.",
+  "ozet": "Yolhan Endüstri, 2019'dan beri İzmir'de nalbur, hırdavat ve sanayi işletmelerine toptan malzeme tedarik eder. Sekiz ürün grubunda 3.800'den fazla ürün listelenir; Bornova'daki merkez depo ve Konak'taki gıda şubeden hizmet verilir. Fiyat ve güncel stok için arayın, bayiler B2B sisteminden sipariş verebilir.",
+  "tarih": "2026-12-01",
+  "gorsel": {
+   "src": "medya/merkez-depo-cephe.webp",
+   "alt": "Yolhan Endüstri merkez depo binası, Bornova İzmir"
+  },
+  "bolumler": [
+   {
+    "id": "urun-gruplari",
+    "baslik": "Hangi ürün gruplarında toptan tedarik yapılır?",
+    "paragraflar": [
+     "Listemizde sekiz ana grup vardır. Her grubun sayfasında ürünleri marka ve ürün koduyla görebilirsiniz. Sitede fiyat yayınlanmaz, fiyat ve stok bilgisi için bizimle iletişime geçin."
+    ],
+    "tablo": {
+     "basliklar": [
+      "Ürün grubu",
+      "Neler var"
+     ],
+     "satirlar": [
+      [
+       "Yapı kimyasalları",
+       "Silikon, mastik, PU köpük, yapıştırıcı ve benzeri ürünler"
+      ],
+      [
+       "Hırdavat ve nalburiye",
+       "Genel hırdavat ve nalbur malzemeleri"
+      ],
+      [
+       "Kesme ve delme araçları",
+       "Kesme diski, flap disk, matkap ucu ve benzerleri"
+      ],
+      [
+       "Bant grubu",
+       "Çeşitli bant türleri"
+      ],
+      [
+       "Boya malzemeleri",
+       "Sprey boya, RAL renkleri ve boya malzemeleri"
+      ],
+      [
+       "El aletleri",
+       "Günlük atölye ve şantiye el aletleri"
+      ],
+      [
+       "İş güvenliği",
+       "İş güvenliği ekipmanları"
+      ],
+      [
+       "Bağlantı ekipmanları",
+       "Dübel, vida ve bağlantı malzemeleri"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "kimler-icin",
+    "baslik": "Kimler için?",
+    "paragraflar": [
+     "Toptan tedarik şu işletmelere yöneliktir:"
+    ],
+    "liste": [
+     "Nalbur ve hırdavat dükkânları",
+     "Boya ve yapı marketleri",
+     "Sanayi siteleri ve atölyeler",
+     "İnşaat firmaları ve müteahhitler"
+    ]
+   },
+   {
+    "id": "nasil-siparis",
+    "baslik": "Nasıl sipariş verilir?",
+    "liste": [
+     "Telefonla veya WhatsApp'tan ürün ve miktarı yazın, fiyat ve stok bilgisini alın.",
+     "Bayi iseniz B2B sistemine giriş yapıp siparişinizi doğrudan verin.",
+     "Bayi değilseniz bayi başvuru formunu doldurun, temsilcimiz sizi arasın.",
+     "Ürün kodu veya fotoğrafı ile gelirseniz aradığınızı daha hızlı buluruz."
+    ]
+   },
+   {
+    "id": "subeler",
+    "baslik": "Depo ve şube adresleri",
+    "liste": [
+     "Merkez Depo, Bornova: Doğanlar Mh. 1411/7 Sk. B Blok, 4/A, Bornova İş Merkezi, 35030 Bornova / İzmir",
+     "Gıda Şube, Konak: Halkapınar Mh. 1201/4 Sk. No:1, Yenişehir, 35040 Konak / İzmir",
+     "Çalışma saatleri: 07:30 – 17:30"
+    ]
+   }
+  ],
+  "sss": [
+   {
+    "s": "İzmir'de toptan hırdavat nereden alınır?",
+    "c": "Yolhan Endüstri, Bornova'daki merkez deposu ve Konak'taki gıda şubesiyle İzmir'de toptan hırdavat ve nalbur malzemesi tedarik eder. 2019'dan beri hizmet verir."
+   },
+   {
+    "s": "Sitede fiyat var mı?",
+    "c": "Hayır, fiyatlar sitede yayınlanmaz. Fiyat ve güncel stok için 0232 458 30 12 numarasını arayabilir veya WhatsApp'tan yazabilirsiniz."
+   },
+   {
+    "s": "Bayi olmadan toptan alım yapılabilir mi?",
+    "c": "Koşullar için bizi arayın. Düzenli alım yapacaksanız bayi başvuru formunu doldurun, temsilcimiz sizi arayıp koşulları anlatsın."
+   },
+   {
+    "s": "Hangi saatlerde açıksınız?",
+    "c": "Çalışma saatlerimiz 07:30 – 17:30'dur."
+   }
+  ],
+  "ilgili": [
+   {
+    "ad": "Tüm ürün grupları",
+    "href": "urun-gruplari.html"
+   },
+   {
+    "ad": "Ürünlerimiz",
+    "href": "urunlerimiz.html"
+   },
+   {
+    "ad": "Bayi başvuru",
+    "href": "bayi-basvuru.html"
+   },
+   {
+    "ad": "İletişim ve şubeler",
+    "href": "iletisim.html"
+   }
+  ]
+ },
+ {
   "slug": "ral-sprey-boya-secimi",
   "baslik": "RAL sprey boya nasıl seçilir?",
   "seoBaslik": "RAL Sprey Boya Seçimi: Kodlar, Renk Aileleri ve Stoktaki Renkler | Yolhan Endüstri",
