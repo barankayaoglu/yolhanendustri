@@ -87,7 +87,7 @@
         "liste": [
           "Merkez Depo, Bornova: Doğanlar Mh. 1411/7 Sk. B Blok, 4/A, Bornova İş Merkezi, 35030 Bornova / İzmir",
           "Gıda Şube, Konak: Halkapınar Mh. 1201/4 Sk. No:1, Yenişehir, 35040 Konak / İzmir",
-          "Çalışma saatleri: 07:30 – 17:30"
+          "Çalışma saatleri: Pazartesi–Cuma 08:00–18:00, Cumartesi 08:00–14:00"
         ]
       }
     ],
@@ -106,7 +106,7 @@
       },
       {
         "s": "Hangi saatlerde açıksınız?",
-        "c": "Çalışma saatlerimiz 07:30 – 17:30'dur."
+        "c": "Çalışma saatlerimiz Pazartesi–Cuma 08:00–18:00, Cumartesi 08:00–14:00'tür. Pazar günü kapalıyız."
       }
     ],
     "ilgili": [
